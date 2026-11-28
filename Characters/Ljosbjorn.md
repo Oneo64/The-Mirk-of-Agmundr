@@ -63,7 +63,7 @@ During a flashback, Ljósbjǫrn's most common response is to zone out and become
 
 Regardless, this does not make Ljósbjǫrn a coward in the face of danger (or something he thinks is); he is rather relatively stable in his emotions. When he feels threatened, he usually becomes purposeful and willing to do whatever it takes to survive, showing weakness only when he has hope.
 
-The presence of his loved ones comforts him greatly, leading him to cherish closeness and physical contact. He is also comforted by the presence of his weapons, sometimes even sleeping with one in his arms.
+The presence of his loved ones comforts him greatly, leading him to cherish closeness and physical contact. He is comforted by the presence of his weapons; for example, he would usually have his sword in his arms when he is resting or sleeping, even when he should feel perfectly safe.
 
 Ten years after his last battle, Ljósbjǫrn has somewhat recovered and now rarely has episodes. When he does, he's only mildly upset and has learned to calm himself down. Regardless, he still resists sharing his inner thoughts and might even refuse altogether, and he can still get irritated by the same triggers.
 
