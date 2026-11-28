@@ -61,11 +61,11 @@ Even if they don't seem like it, half of Ljósbjǫrn's personality flaws actuall
 
 During a flashback, Ljósbjǫrn's most common response is to zone out and become very quiet with a blank expression, as if his mind has temporarily shut down. After coming back, he can remember what happened while he was zoned out, but only in fragments. If he isn't zoning out, he usually gets bitter, inconsiderate, and hard to deal with, usually ignoring people or downplaying his thoughts when asked what's going through his mind.
 
-Regardless, this does not make Ljósbjǫrn a coward in the face of danger (or something he thinks is); he is rather relatively stable in his emotions. When he feels threatened, he usually becomes purposeful and willing to do whatever it takes to ensure survival, only showing a glimmer of weakness when there is hope.
+Regardless, this does not make Ljósbjǫrn a coward in the face of danger (or something he thinks is); he is rather relatively stable in his emotions. When he feels threatened, he usually becomes purposeful and willing to do whatever it takes to survive, showing weakness only when he has hope.
 
-The presence of his loved ones comforts him greatly, leading him to cherish closeness and physical contact. He is also comforted by the presence of his weapons, sometimes even sleeping with one within reach.
+The presence of his loved ones comforts him greatly, leading him to cherish closeness and physical contact. He is also comforted by the presence of his weapons, sometimes even sleeping with one in his arms.
 
-Ten years after his last battle, Ljósbjǫrn has somewhat recovered and now rarely has episodes. When he does, he's only mildly upset and has learned to calm himself down. Regardless, he is still reluctant to share his inner thoughts and might even refuse to share them altogether, and he can still get irritated over the same triggers.
+Ten years after his last battle, Ljósbjǫrn has somewhat recovered and now rarely has episodes. When he does, he's only mildly upset and has learned to calm himself down. Regardless, he still resists sharing his inner thoughts and might even refuse altogether, and he can still get irritated by the same triggers.
 
 ### Rúna
 [*See: Rúna.md*](Runa.md)
