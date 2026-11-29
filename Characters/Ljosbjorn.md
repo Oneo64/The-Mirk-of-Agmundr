@@ -3,7 +3,7 @@
 	<tr> <th colspan=2>Ljósbjǫrn inn lifandi</th> </tr>
 	<tr> <th colspan=2>ᛚᛁᚢᛋᛒᛁᚬᚱᚾ ᛁᚾ ᛚᛁᚠᚬᚾᛏᛁ</th> </tr>
 	<tr> <th colspan=2><img src="https://github.com/Oneo64/The-Mirk-of-Agmundr/blob/main/Art/Ljosbjorn/PixelArtPortrait380x380.png" alt="test" width="270"></th> </tr>
-	<tr> <td>Aliases</td> <td>Bewitched by elves <i>(by Sága)</i></td> </tr>
+	<tr> <td>Aliases</td> <td>Big puppy <i>(by Rúna)</i><br>Cursebearer <i>(by Sága)</i></td> </tr>
 	<tr> <td>Alignment</td> <td>Neutral</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company</td> </tr>
 	<tr> <td>Occupation</td> <td>Settler<br>Farmer</td> </tr>
