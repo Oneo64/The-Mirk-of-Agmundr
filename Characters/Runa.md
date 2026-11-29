@@ -53,9 +53,9 @@ Rúna speaks informally and doesn't talk much, usually hesitating on the first w
 ### Ljósbjǫrn
 [*See: Ljósbjǫrn.md*](Ljosbjorn.md)
 
-Rúna is noticeably kinder and softer to Ljósbjǫrn, becoming more playful and letting out all her restrained behaviour by teasing and chiding him for his behaviour. She likes to sneakily try on his equipment whenever he isn't wearing it. Because of her perfectionism, she has an unusually caring side since she is always making sure nothing makes him uncomfortable.
+Rúna loves Ljósbjǫrn very much and feels like he is one of the only people she can be truly open with. She has a bold side only to him, becoming more playful by teasing and chiding him for his behaviour, and sneakily trying on equipment whenever he isn't around. Because of her perfectionism, she also has an unusually caring side since she is always making sure nothing makes him uncomfortable.
 
-Sometimes, Rúna gets frustrated with some of Ljósbjǫrn's tendencies, especially his stubbornness and protectiveness. Even though she finds them difficult to deal with, she works around them by telling him off and calling him a "big puppy".
+Sometimes, Rúna gets frustrated with some of Ljósbjǫrn's tendencies, especially his stubbornness and protectiveness. Although they used to feel suffocating to her because of her upbringing, she has slowly grown to enjoy them. One particular endearment is that she likes to call him a "big puppy" whenever he is being persistent.
 
 Despite their marriage being very affectionate, it is also very private since they don't mention it often, and public displays of affection from them are very rare.
 

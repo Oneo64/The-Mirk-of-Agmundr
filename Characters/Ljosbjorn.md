@@ -3,7 +3,7 @@
 	<tr> <th colspan=2>Ljósbjǫrn inn lifandi</th> </tr>
 	<tr> <th colspan=2>ᛚᛁᚢᛋᛒᛁᚬᚱᚾ ᛁᚾ ᛚᛁᚠᚬᚾᛏᛁ</th> </tr>
 	<tr> <th colspan=2><img src="https://github.com/Oneo64/The-Mirk-of-Agmundr/blob/main/Art/Ljosbjorn/PixelArtPortrait380x380.png" alt="test" width="270"></th> </tr>
-	<tr> <td>Aliases</td> <td>Ljǫrn <i>(casual byname)</i><br>Ljarni <i>(affectionate)</i><br>Bewitched by elves <i>(by Sága)</i></td> </tr>
+	<tr> <td>Aliases</td> <td>Bewitched by elves <i>(by Sága)</i></td> </tr>
 	<tr> <td>Alignment</td> <td>Neutral</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company</td> </tr>
 	<tr> <td>Occupation</td> <td>Settler<br>Farmer</td> </tr>
@@ -23,7 +23,7 @@
 	<tr> <td>Eye color</td> <td>Pale blue</td> </tr>
 </tbody></table>
 
-Ljósbjǫrn the Survivor, commonly known as Ljǫrn, was a settler who travelled to a northern island under the command of Hallgrímr. He is now a farmer. He spends his spare time felling trees, making firewood, and hunting deer.
+Ljósbjǫrn the Survivor was a settler who travelled to a northern island under the command of Hallgrímr. He is now a farmer. He spends his spare time felling trees, making firewood, and hunting deer.
 
 ## Appearance
 Ljósbjǫrn is a weathered man with long wavy dark blond hair, a short scruffy beard, and pale skin. His pale blue eyes are downturned and hooded, making him look constantly sleep-deprived. He has a lean body softened by some fat, and he stands at a height of 5'9".
@@ -70,9 +70,11 @@ Ten years after his last battle, Ljósbjǫrn has somewhat recovered and now rare
 ### Rúna
 [*See: Rúna.md*](Runa.md)
 
-To put it simply, Ljósbjǫrn loves Rúna very much. He is softer and more open around her, and her small habits have always endeared her to him, like her fidgeting, teasing, and avoidance of cracks in the ground. Although he thinks that she can be a bit childish sometimes, he plays along with her anyway.
+To put it simply, Ljósbjǫrn loves Rúna very much. He associates her with home and shelter, and feels like he could truly lower his guard. Her habits and tendencies have always endeared her to him, like her fidgeting, teasing, and avoidance of cracks in the ground. Although he thinks that she can be childish, he would never compare her to someone considered younger or newer than him.
 
-Although Ljósbjǫrn is not a controlling person, he is very protective of Rúna and would worry about her safety whenever she wants to do something that he considers dangerous, like exploring the forest or going out at night.
+Ljósbjǫrn was once an extremely protective person and viewed protectiveness as something that was only physical, leading him to overlook the possibility of mistreating her emotions. His protectiveness would sometimes be in the grey area with control. This alone has sparked several conflicts. However, he has promised to change himself.
+
+Although he may still be just as protective, he has learnt how to give her space and tries to be emotionally supportive by listening or reassuring her, while still being extremely awkward at it.
 
 Ljósbjǫrn's love languages are physical touch and acts of service, and he usually craves gestures like hugging, cuddling, holding hands, or sitting close to her, which he finds extremely comforting. Despite being shy, he has slowly gotten used to physical affection and sometimes even embraces it.
 
