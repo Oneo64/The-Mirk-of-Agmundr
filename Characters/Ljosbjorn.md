@@ -31,7 +31,9 @@ Ljósbjǫrn is a weathered man with long wavy dark blond hair, a short scruffy b
 Ljósbjǫrn is often seen wearing a brown woollen cloak, a simple blue tunic, a baldric holding a sword and scabbard, a pair of trousers with leg wraps, some leather boots, and a Mjǫllnir necklace. For combat and travelling, he has a spear and a shield.
 
 ### Scars
-Ljósbjǫrn has an arrow scar on his left shoulder and two scars on his knees from an old falling accident.
+Ljósbjǫrn has an arrow scar on his left shoulder, which he got from being attacked. He has two scars on his knees from an old falling accident during his childhood.
+
+Although barely noticeable, the left side of his face is more aged and withered, with a more hooded eye, more wrinkles, and less beard. He got this from lying down sideways on snow.
 
 ## Personality
 Ljósbjǫrn is a reserved man who seems to carry a composed demeanour. Although many see him as unapproachable, he is very respectful to others (especially elders and superiors), showing it by responding appropriately and bowing his head. Furthermore, he tries to be humble and reasonable, wanting to be seen as a good person.
