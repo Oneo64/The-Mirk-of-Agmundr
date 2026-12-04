@@ -1,1 +1,1 @@
-No AI has been used to create any of the art here, and are all drawn by me.
+No AI has been used for any of the art pieces in this folder. They are all in fact drawn by me.
