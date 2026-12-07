@@ -76,7 +76,7 @@ Ten years after his last battle, Ljósbjǫrn has somewhat recovered and now rare
 
 To put it simply, Ljósbjǫrn loves Rúna very much. He associates her with home and shelter, and feels like he could truly lower his guard. Her habits and tendencies have always endeared her to him, like her fidgeting, teasing, and avoidance of cracks in the ground. Although he thinks that she can be childish, he would never compare her to someone considered younger or newer than him.
 
-Ljósbjǫrn was once an extremely protective person and viewed protectiveness as something that was only physical, leading him to overlook the possibility of mistreating her emotions. His protectiveness would sometimes be in the grey area with control. This alone has sparked several heartbreaking confrontations, resulting in promises to change himself.
+Ljósbjǫrn was once extremely protective and saw protectiveness as purely physical, which led him to overlook the possibility of mistreating her emotions. His protectiveness sometimes veered into control, where he would deliberately stop her from doing even remotely risky things. This alone has sparked several heartbreaking confrontations, resulting in promises to change himself.
 
 Although he may still be just as protective, he has learnt how to give her space and tries to be emotionally supportive by listening or reassuring her, while still being extremely awkward at it.
 
