@@ -58,7 +58,7 @@ Ljósbjǫrn has several notable habits:
 Ljósbjǫrn's favourite food is venison, a meat he will quickly devour if cooked well. His second favourite food is dried, hard bread with the crust because it's chewy. Although he doesn't have a good sense of humour, he finds himself smiling or chuckling to himself at slapstick humour.
 
 ### Voice
-Ljósbjǫrn speaks in a direct and simple manner, but never blurts things out unless startled. Sometimes, he stammers during his shy moments and struggles to say what he wants to say. His natural voice is cold and gravelly, becoming hoarse when he is tired.
+Ljósbjǫrn speaks in a direct and simple manner, but never blurts things out unless startled. When flustered, he becomes speechless, stammers his words, or struggles with what he wants to say. His natural voice is cold and gravelly, becoming hoarse when he is tired.
 
 ### Trauma
 Even if they don't seem like it, half of Ljósbjǫrn's personality flaws actually come from his trauma. He is unusually susceptible to noises like movement or yelling, or sights like bonfires or people standing over him, especially during the night or in the darkness. Insomnia and nightmares sometimes trouble him, making it difficult for him to fall asleep because he's afraid of waking up to fights. He can get paranoid if he feels cold, hungry, cornered, restrained, or interrogated, or if he's inside a forest and feels like he's being followed/watched. Sometimes, he might genuinely feel "cold" even if the weather isn't, which makes him sit closer to fires or wear his cloak more often than others.
