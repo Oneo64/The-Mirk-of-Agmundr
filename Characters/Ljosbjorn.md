@@ -109,7 +109,7 @@ Although Ljósbjǫrn treats Alfarr no differently than a friend, despite being h
 - "Þat er sagt at þeir trǫll njósna á oss aptr... vér skyldu búa oss undir, ef reyna þeir at berjask við oss."
 
 #### Flustered
-- "Sem... þetta?" *(He says this as he's nervously trying something new.)*
+- "Uh..."
 - "Hvat... gerir... þú...?"
 
 #### Confused
