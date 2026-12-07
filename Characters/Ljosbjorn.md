@@ -55,7 +55,7 @@ Ljósbjǫrn has several notable habits:
 - When frustrated, he quietly uses strong language under his breath, but avoids using extreme insults or belittling.
 - When nervous, he caresses the right side of his neck.
 
-Ljósbjǫrn's favourite food is venison, a meat he will quickly devour if cooked well. His second favourite food is dried, hard bread with the crust because it's chewy. Although he doesn't have a good sense of humour, he finds himself smiling or chuckling to himself at slapstick humour.
+Ljósbjǫrn's favourite food is venison, a meat he will quickly devour if cooked well. His second favourite food is dried, hard bread with the crust because it's chewy. Although he doesn't have a good sense of humour, he finds himself smiling or chuckling to himself at slapstick.
 
 ### Voice
 Ljósbjǫrn speaks in a direct and simple manner, but never blurts things out unless startled. When flustered, he becomes speechless, stammers his words, or struggles with what he wants to say. His natural voice is cold and gravelly, becoming hoarse when he is tired.
