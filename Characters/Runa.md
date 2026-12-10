@@ -5,7 +5,7 @@
 	<tr> <th colspan=2><img src="https://github.com/Oneo64/The-Mirk-of-Agmundr/blob/main/Art/Runa/PixelArtPortrait380x380.png" alt="test" width="270"></th> </tr>
 	<tr> <td>Alignment</td> <td>Neutral Good</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company</td> </tr>
-	<tr> <td>Occupation</td> <td>Merchant<br>Woodcarver<br>Settler <i>(former)</i></td> </tr>
+	<tr> <td>Occupation</td> <td>Merchant<br>Woodcarver<br>Farmer <i>(occasional)</i><br>Settler <i>(former)</i></td> </tr>
 	<tr> <td>Hobbies</td> <td>Carving<br>Exploring<br>Stargazing</td> </tr>
 	<tr> <th colspan=2>Biographical information</th> </tr>
 	<tr> <td>Age</td> <td>22 <i>(before story)</i><br>23 <i>(after story)</i><br>35 <i>(current)</i></td> </tr>
