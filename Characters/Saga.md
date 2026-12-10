@@ -4,7 +4,7 @@
 	<tr> <th colspan=2>ᛋᚬᚴᛅ</th> </tr>
 	<tr> <td>Alignment</td> <td>Chaotic Neutral</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company</td> </tr>
-	<tr> <td>Occupation</td> <td>Settler</td> </tr>
+	<tr> <td>Occupation</td> <td>Noble<br>Shieldmaiden<br>Settler <i>(former)</i></td> </tr>
 	<tr> <th colspan=2>Biographical information</th> </tr>
 	<tr> <td>Age</td> <td>20 <i>(before story)</i><br>21 <i>(after story)</i><br>33 <i>(current)</i></td> </tr>
 	<tr> <td>Birthplace</td> <td>Álhringr, Iceland</td> </tr>

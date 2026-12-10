@@ -4,7 +4,7 @@
 	<tr> <th colspan=2>ᚱᛅᚴᚾᚼᛁᛚᛏᚱ ᛁᚾ ᚼᛅᛚᚠᚴᚢᚴᚱ</th> </tr>
 	<tr> <td>Alignment</td> <td>Lawful Neutral</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company</td> </tr>
-	<tr> <td>Occupation</td> <td>Settler<br>Healer</td> </tr>
+	<tr> <td>Occupation</td> <td>Healer<br>Settler <i>(former)</i></td> </tr>
 	<tr> <th colspan=2>Biographical information</th> </tr>
 	<tr> <td>Age</td> <td>Mid 40s <i>(past)</i><br>Late 50s <i>(current)</i></td> </tr>
 	<tr> <td>Birthplace</td> <td>Álhringr, Iceland</td> </tr>

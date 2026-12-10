@@ -4,7 +4,7 @@
 	<tr> <th colspan=2>ᚼᛅᛚᚴᚱᛁᛘᚱ ᛋᛏᛅᛁᚾᛅᚢᚴᛅ</th> </tr>
 	<tr> <td>Alignment</td> <td>Chaotic Good</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company</td> </tr>
-	<tr> <td>Occupation</td> <td>Settler<br>Chieftain</td> </tr>
+	<tr> <td>Occupation</td> <td>Chieftain of Hrafnhamarr<br>Settler <i>(former)</i></td> </tr>
 	<tr> <th colspan=2>Biographical information</th> </tr>
 	<tr> <td>Age</td> <td>45 <i>(past)</i><br>57 <i>(current)</i></td> </tr>
 	<tr> <td>Birthplace</td> <td>Álhringr, Iceland</td> </tr>

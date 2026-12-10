@@ -6,7 +6,7 @@
 	<tr> <td>Aliases</td> <td>Coward <i>(by Ingólfr)</i><br>Fated <i>(by Hlǫkkný)</i></td> </tr>
 	<tr> <td>Alignment</td> <td>Neutral</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company</td> </tr>
-	<tr> <td>Occupation</td> <td>Settler<br>Housecarl</td> </tr>
+	<tr> <td>Occupation</td> <td>Housecarl<br>Warrior<br>Settler (former)</td> </tr>
 	<tr> <td>Hobbies</td> <td>Exploration<br>Sparring<br>Veldistafl</td> </tr>
 	<tr> <th colspan=2>Biographical information</th> </tr>
 	<tr> <td>Age</td> <td>20 <i>(before story)</i><br>21 <i>(after story)</i><br>33 <i>(current)</i></td> </tr>
