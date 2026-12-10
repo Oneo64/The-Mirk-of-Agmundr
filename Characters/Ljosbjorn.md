@@ -106,7 +106,7 @@ Although Ljósbjǫrn treats Alfarr no differently than a friend, despite being h
 - "Ek... ek veit eigi. Mér finnsk at hafa... uh... pottrétt." *(Ordering his food in a tavern.)*
 - "Já, hǫfðingi minn."
 - "Ver þú eigi fáránlig."
-- "Þat er sagt at þeir trǫll njósna á oss aptr... vér skyldu búa oss undir, ef reyna þeir at berjask við oss."
+- "Þat er sagt at þau trǫll njósna á oss aptr... vér skyldu búa oss undir, ef reyna þeir at berjask við oss."
 
 #### Flustered
 - "Uh..."
