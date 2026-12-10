@@ -115,15 +115,11 @@ Even though Rúna has a spear, she can't use it well. She only knows how to thru
 Despite the image of a mellow girl, Rúna is absolutely fine and accustomed to carrying heavy things such as firewood or sacks of crops.
 
 ## Lore
-Rúna was born to a successful merchant's family in AD 920. Njáll, her father, was a fisherman and a merchant; her mother, Þórný, was a Danish woodcarver. They owned several cattle, several chickens, and a karve boat, which were all valuable assets.
+Rúna was an only child born to a merchant and artisan family in AD 920. Njáll, her father, was a fisherman and a merchant; her mother, Þórný, was a Danish woodcarver. They were successful and well-respected in the market, owning several valuable assets, including cattle, chickens, and a boat. She had a relatively sheltered upbringing with overprotective parents who would never allow her near other people. As a result, she spent most of her childhood alone and became a timid person.
 
-However, Rúna's parents were overprotective of her, always reluctant to let her roam freely on the streets. They would only allow her to be near home or in the local forest area. As a result, she spent most of her childhood alone, roaming around the forest or watching the people walk by on her local street. She also became a timid and bashful person, feeling conscious of herself in front of strangers.
+During her teenage years, Rúna learned how to carve wood from her mother and first made simple spoons, bowls, and runesticks. She picked up herbalism as a hobby with the amount of time she spent in the forest. When she first set up her booth in the local market, she would receive a lot of criticism on the perfection of her own makings. Gradually, she started to worry about her failure and eventually stopped trying to sell them.
 
-In her teenage years, Rúna began to learn how to carve wood, tutored by her mother. She first learned how to make simple spoons and bowls, and runesticks. Furthermore, she picked up herbalism as a hobby and an interest, since she had slowly found it intriguing with the amount of time she spent in the forest.
-
-One day, Rúna got her first stall set up in the market street, putting several of her carvings up for sale. But, as she tried to make a coin, she would receive a lot of criticism: they weren't symmetrical, there was a nick, the spoon handle wasn't evenly thick... With every attempt, she got more and more worried about her failure, until she eventually stopped trying to sell them.
-
-During one tragic night, Rúna was woken up to a war horn. It blew twice, then twice again, then twice again... they were signalling a Viking raid. Hurriedly, Njáll ushered her and Þórný to flee inland towards the community hall. But when they arrived, she realised that her father wasn't there. Assuming the worst, she had no choice but to hope the raiders would leave quickly.
+One night, Rúna woke up to a devastating Viking raid. Njáll hurriedly ushered her and Þórný to flee inland towards the community hall, where they would be safe. But when they arrived, she realised that her father wasn't there. Assuming the worst, she had no choice but to stay and hope the raiders would leave quickly.
 
 Several hours passed. By the time they were safe, the sun had begun to dawn. Rúna and her mother both returned to the home, expecting to hear of her father's death. But to their surprise, he was alive in the house with a missing left hand.
 
