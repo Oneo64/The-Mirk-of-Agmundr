@@ -6,7 +6,7 @@
 	<tr> <td>Aliases</td> <td>Big puppy <i>(by Rúna)</i><br>Cursebearer <i>(by Sága)</i></td> </tr>
 	<tr> <td>Alignment</td> <td>Neutral</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company</td> </tr>
-	<tr> <td>Occupation</td> <td>Farmer<br>Hunter<br>Settler <i>(former)<br>Warrior <i>(retired)</i></td> </tr>
+	<tr> <td>Occupation</td> <td>Farmer<br>Hunter<br>Settler <i>(former)</i><br>Warrior <i>(retired)</i></td> </tr>
 	<tr> <td>Hobbies</td> <td>Hunting<br>Tree-felling<br>Woodcutting</td> </tr>
 	<tr> <th colspan=2>Biographical information</th> </tr>
 	<tr> <td>Age</td> <td>25 <i>(before story)</i><br>26 <i>(after story)</i><br>38 <i>(current)</i></td> </tr>
