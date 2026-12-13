@@ -159,9 +159,9 @@ However, he wasn't always ignored. He would often play sword-fighting with his b
 
 During a stroll in the forest one day, he saw a pretty girl by the river (who was Rúna) and developed a short-lived crush on her. He was scolded by Mjaðveig when he came back, saying that the girl could have been a forest elf. He cannot remember much about his encounter, except that he saw a pretty girl by the forest river and was scolded by his mother for it.
 
-In his late teens, he began to show interest in hunting and was taken out to the wilderness by his father to learn how to hunt, first learning how to hunt deer. He was taught how to throw a spear and use it with a shield. Later, he would go out by himself and hunt down a deer all by himself.
+One of his happiest moments is from his late teens, when his father first decided to teach him how to hunt deer in the wilderness, along with other things such as spear-throwing. To this day, even the first time of going out into the forest with his father is a vivid memory.
 
-Ljósbjǫrn witnessed the moment when his father passed his sword to Úlfnir, the oldest brother in the family. Guðormr, his paternal grandfather, first acquired it after returning from a Viking raid in Scotland, and passed it down to Aðalgeirr before death. Úlfnir proudly carried his inherited sword in public whenever he could. Ljósbjǫrn envied him because of his inheritance.
+Ljósbjǫrn witnessed the moment when his father passed his sword to Úlfnir, the oldest brother in the family. Guðormr, his paternal grandfather, first acquired it after returning from a Viking raid in Scotland and passed it down to Aðalgeirr before death. Úlfnir proudly carried his inherited sword in public whenever he could. Ljósbjǫrn envied him because of his inheritance.
 
 ### The Attack of Álhringr
 During the night of his twenty-fourth summer, Ljósbjǫrn woke up to a violent raid. He quickly armed himself with his spear and shield, equipped his helmet, and went out with his brothers. He saw Kolbrandr's house in flames and rushed inside to see nothing but a suffocating, smouldering wooden structure with no one in it. A burning log broke off from the frame, almost killing him as he searched for the blacksmith.
