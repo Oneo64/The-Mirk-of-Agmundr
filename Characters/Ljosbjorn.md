@@ -106,7 +106,7 @@ Although Ljósbjǫrn treats Alfarr no differently than a friend, despite being h
 - "Ek... ek veit eigi. Mér finnsk at hafa... uh... pottrétt." *(Ordering his food in a tavern.)*
 - "Já, hǫfðingi minn."
 - "Ver þú eigi fáránlig."
-- "Þat er sagt at þau trǫll njósna á oss aptr... vér skyldu búa oss undir, ef reyna þeir at berjask við oss."
+- "Þat er sagt at þau trǫll njósna á oss aptr... vér skyldu búa oss undir, ef reyna þau at berjask við oss."
 
 #### Flustered
 - "Uh..."
@@ -119,6 +119,7 @@ Although Ljósbjǫrn treats Alfarr no differently than a friend, despite being h
 #### Angry
 - "Halfvítin svín..." *(Insulting his attackers after getting into a bar fight.)*
 - "Bragða þetta járn!" *(A battlecry which he shouts as he swings a sword.)*
+- "Ef vilja þeir bardaga við mik, þá gefi ek þeim bardaga!" *(Being stubborn and angry.)*
 - "Ver þú fjarr!"
 - "Hvat er þetta?!"
 - "Ek skal taka á hánum bráðum."
