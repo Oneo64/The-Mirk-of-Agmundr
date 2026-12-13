@@ -127,8 +127,8 @@ Although Ljósbjǫrn treats Alfarr no differently than a friend, despite being h
 #### Emotional
 - "Elskan, ek... uh... ek vil... ek þarf faðm." *(Having difficulty asking for a hug.)*
 - "Elskan, ek... ek varð at verja mik frá einhverjum mǫnnum." *(Explaining his bruises.)*
+- "Þér líðr varmliga..."
 - "Þú ert fǫgr þó í því. Finnsk mér."
-- "Þér líðr varmliga... var þér greiðliga kalt?"
 
 ## Abilities
 ### Physicality
