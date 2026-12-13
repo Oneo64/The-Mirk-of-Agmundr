@@ -164,17 +164,15 @@ One of his happiest moments is from his late teens, when his father first decide
 Ljósbjǫrn witnessed the moment when his father passed his sword to Úlfnir, the oldest brother in the family. Guðormr, his paternal grandfather, first acquired it after returning from a Viking raid in Scotland and passed it down to Aðalgeirr before death. Úlfnir proudly carried his inherited sword in public whenever he could. Ljósbjǫrn envied him because of his inheritance.
 
 ### The Attack of Álhringr
-During the night of his twenty-fourth summer, Ljósbjǫrn woke up to a violent raid. He quickly armed himself with his spear and shield, equipped his helmet, and went out with his brothers. He saw Kolbrandr's house in flames and rushed inside to see nothing but a suffocating, smouldering wooden structure with no one in it. A burning log broke off from the frame, almost killing him as he searched for the blacksmith.
+At midnight, Ljósbjǫrn woke up to a tragic Viking raid that would change their lives. After arming himself, he went out with his brothers to defend their home. He saw Kolbrandr's house in flames and couldn't help but rush inside to search for him, but he saw nothing but a suffocating, smouldering wooden structure with no one in it. What finally forced him out was when he noticed the house begin to collapse, when a burning log broke off and almost struck him.
 
-After Ljósbjǫrn and Alfarr drove another attacker away, he watched from afar as Úlfnir fought off several Vikings. But to his horror, one of them flanked Úlfnir and planted a war axe into Úlfnir's neck. He was frozen in place, unable to react.
+Ljósbjǫrn regrouped with Alfarr and drove an attacker away as Úlfnir fought another attacker in the distance. But to his horror, Úlfnir was eventually outnumbered, struck in the neck with an axe, and instantly killed.
 
-Two attackers, one warrior and one bowman, took advantage of this and advanced onto him. He raised his shield and hid behind it as he saw the bowman shoot at him, but the arrow went straight through and struck his shoulder. He tried to block again as the warrior swung a Dane axe at him, but his shield was smashed.
+Because of his inaction, he was attacked by surprise by two Vikings (one of them had a bow). During the fight, the bowman shot an arrow at him, and he raised his shield to block it, but it went straight through and struck his left shoulder. Although he tried to fight back, his efforts were futile; the warrior was large and clad in maille, wielding a Dane axe that destroyed both his shield and spear.
 
-The fight didn't last long, Ljósbjǫrn's spear being cut in half by the Viking warrior's axe. He tripped over a small indent and landed on the ground. The warrior raised his weapon and was right about to kill him, but Alfarr barged in and slammed into the warrior, delaying his attack. Ljósbjǫrn scrambled to his feet, grabbed the upper half of his broken spear, and fled into the forest. He stayed the night there, cold and helpless in the dark.
+Finally, he tripped over a small indent and landed on the ground. As the warrior raised his weapon, Alfarr barged into the fight and slammed himself into the warrior. Taking this opportunity to save his life, he scrambled to his feet, grabbed the upper half of his broken spear, and fled into the forest. He spent the entire night there, only returning to the village once he realised the battle was over.
 
-When morning came, he woke to the sunlight and began to feel nauseous due to blood loss. He snuck back into the village after realising the invaders had left, and had his arrow wound treated by healers.
-
-As the oldest living son, Ljósbjǫrn was given Úlfnir's sword. However, he did not gain the support of the people, especially the chieftain, his father, and his sister, who called him a coward and a dishonourable man. Alfarr and Mjaðveig were more sympathetic to him and did not call him such things.
+Sadly, the people called Ljósbjǫrn a coward and a dishonourable man for fleeing battle. Now that Úlfnir was dead, even his father spited him as the sword was passed down to him. Alfarr and Mjaðveig were more sympathetic and did not call him those things.
 
 ## Name Translations
 - **Younger Futhark:** ᛚᛁᚢᛋᛒᛁᚬᚱᚾ
