@@ -129,6 +129,7 @@ Although Ljósbjǫrn treats Alfarr no differently than a friend, despite being h
 - "Elskan, ek... ek varð at verja mik frá einhverjum mǫnnum." *(Explaining his bruises.)*
 - "Þér líðr varmliga..."
 - "Þú ert fǫgr þó í því. Finnsk mér."
+- "Fyrirgefa mér... þat er... þat er... neitt. Ek... ek ateins verð svána stundum."
 
 ## Abilities
 ### Physicality
