@@ -125,7 +125,7 @@ Although Ljósbjǫrn treats Alfarr no differently than a friend, despite being h
 - "Ek skal taka á hánum bráðum."
 
 #### Emotional
-- "Elskan, ek... uh... ek vil... ek þarf faðm." *(Having difficulty asking for a hug.)*
+- "Elskan, ek... ek vil... ek þarf faðm." *(Having difficulty asking for a hug.)*
 - "Elskan, ek... ek varð at verja mik frá einhverjum mǫnnum." *(Explaining his bruises.)*
 - "Þér líðr varmliga..."
 - "Þú ert fǫgr þó í því. Finnsk mér."
