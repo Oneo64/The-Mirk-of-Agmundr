@@ -119,7 +119,7 @@ Although Ljósbjǫrn treats Alfarr no differently than a friend, despite being h
 #### Angry
 - "Halfvítin svín..." *(Insulting his attackers after getting into a bar fight.)*
 - "Bragða þetta járn!" *(A battlecry which he shouts as he swings a sword.)*
-- "Ef vilja þeir bardaga við mik, þá gefi ek þeim bardaga!" *(Being stubborn and angry.)*
+- "Ef vilja þeir bardaga við okkr, þá gefi ek þeim bardaga!" *(Being stubborn and angry.)*
 - "Ver þú fjarr!"
 - "Hvat er þetta?!"
 - "Ek skal taka á hánum bráðum."
