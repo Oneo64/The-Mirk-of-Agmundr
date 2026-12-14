@@ -91,7 +91,7 @@ Although Ljósbjǫrn treats Alfarr no differently than a friend, despite being h
 
 ### Example dialogues
 #### Main story
-- "Vér eru í nánd."
+- "Vér erum í nánd."
 - "Þat fellr!"
 - "Ek þarf smá stund."
 - "Skóg... skógrinn...?"
