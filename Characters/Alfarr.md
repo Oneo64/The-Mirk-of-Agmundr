@@ -46,7 +46,7 @@ Alfarr can play Veldistafl, a 2-player strategy board game.
 
 ## Example Dialogues
 - "Ljǫrn, hugsarðu enn Álhring?"
-- "Ek sagða þér at þetta land myndi gera okkr ríka. Mun þú, ferr faðir til Fjǫrðvíks. Stríðin náir þá eigi þarna. Þú þarft eigi at vera áhyggjusamr fyrir þá."
+- "Ek sagða þér at þetta land myndi gera okkr ríka. Mun þú, ferr faðir til Fjǫrðvíks. Stríðin náir þá eigi þarna. Þú þarft eigi at vera áhyggjusamr fyrir þeim."
 - "Hvat sem er gott fyrir þik."
 - "Þetta er tækifæri til okkar!"
 - "Þórr, hjalpa þú mér..."
