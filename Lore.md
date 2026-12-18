@@ -1,4 +1,6 @@
 # Lore
+**WARNING:** The following text is outdated! For further lore, please refer to [this file](https://github.com/Oneo64/The-Mirk-of-Agmundr-Story/blob/main/ThirdDraft/Plot.md)!
+
 I will try to explain the lore with equal attention and importance for each character, so hopefully no one overshadows the others. Disclaimer: This file may not be 100% accurate, but it should convey all the main turning points and events of the story. Please refer to [this file](https://github.com/Oneo64/The-Mirk-of-Agmundr-Story/blob/main/SecondDraft/Plot.md) to see the full version.
 
 ## About 20 years ago
