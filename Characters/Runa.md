@@ -82,10 +82,12 @@ Rúna thinks Gunnarr is a genuinely good person and considers him a friend. She 
 
 #### Confused
 - "Hvat þýðirðu?"
+- "Hví viltu vita?"
 - "Talaði hann til mín...?"
 
 #### Angry
 - "Þat var úþarft."
+- "Hvernig dirfisk þú!"
 - "Þetta er eigi kamilla. Þetta er allt annat."
 
 #### Emotional
