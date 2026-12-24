@@ -89,12 +89,10 @@ Rúna thinks Gunnarr is a genuinely good person and considers him a friend. She 
 - "Þetta er eigi kamilla. Þetta er allt annat."
 
 #### Emotional
-- "Þú ert svá stífr!" *(Teasing Ljósbjǫrn for being stiff during a hug.)*
-- "Ljarni, m-mér er kalt." *(Trying to indirectly tell Ljósbjǫrn that she wants to hug him.)*
-- "Þú ert seinn, veiztu. Hefirðu orðit þurr bolr af því at skera svá marga viðu?" *(Teasing Ljósbjǫrn again, but also trying to be braver than she usually is.)*
+- "Þú ert svá stífr!"
 - "Þú skyldir vera varkárari."
 - "Hverr finnsk hánum at hann séi...?"
-- "E-en... en fannsk mér at þ-þat væri eigi með b-beyglu..."
+- "Þú ert seinn, veiztu. Hefirðu orðit þurr bolr af því at skera svá marga viðu?"
 
 ## Abilities
 ### Domestic Skills
