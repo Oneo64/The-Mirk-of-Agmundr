@@ -36,7 +36,7 @@ Ljósbjǫrn has an arrow scar on his left shoulder, which he got from being atta
 Although barely noticeable, the left side of his face is more aged and withered, with a more hooded eye, more wrinkles, and less beard. He got this from lying down sideways on snow.
 
 ## Personality
-Ljósbjǫrn is a reserved man who seems to carry a composed demeanour. Although many see him as unapproachable, he is very respectful to others (especially elders and superiors), showing it by responding appropriately and bowing his head. He tries to be humble and reasonable, wanting to be seen as a good person.
+Ljósbjǫrn is a reserved man who seems to carry a composed demeanour. Although many see him as unapproachable, he is very respectful to others (especially elders and superiors), showing it by responding appropriately and bowing his head. Moreover, he is courageous and tries to be humble and reasonable, wanting to be seen as a good person.
 
 However, Ljósbjǫrn is deeply flawed once the cracks begin to show. He has trouble expressing his emotions properly, especially his wants, needs, and things like love (he always hesitates or avoids them), and will often frame them as something he needs in a materialistic, literal, or inevitable sense. Furthermore, he is stubborn in his decisions and easily angered, though he can be forgiving.
 
@@ -47,8 +47,6 @@ Although many people assume that he lacks empathy, he is actually just not brave
 Ljósbjǫrn believes he is confident, fearless, and independent, and he presents himself as such. But deep down, he is actually insecure and is afraid of being called weak and cowardly. He pessimistically views war as inevitable and thinks violence is sometimes necessary to solve certain problems; he is actually a peace seeker, even if he doesn't like to admit it.
 
 Despite his insecurities, Ljósbjǫrn is responsible and honest when it comes to taking accountability for his actions, usually admitting to things he has done that most people would be afraid to confess.
-
-After his main arc ended, Ljósbjǫrn gained courage and became more willing to confront threats despite outwardly showing fear. Not only that, his fighting style has grown more offensive than defensive, sometimes with a blunt insult or two whenever he feels like it.
 
 Ljósbjǫrn has several notable habits:
 - When alone, he likes to use sticks, rocks, and sometimes the end of his spear to draw and fiddle with dirt, then erase them when someone comes over or before he leaves.
@@ -133,7 +131,7 @@ Although Ljósbjǫrn treats Alfarr no differently than a friend, despite being h
 
 ## Abilities
 ### Physicality
-Ljósbjǫrn fights with a spear and shield. He is trained in wrestling and can pin or tackle someone to the ground, or fight against someone trying to wrestle him. Because of an arrow injury, his left arm is weakened.
+Ljósbjǫrn fights with a spear and shield and has been trained since his teens. With the sword, he is mostly self-taught and cannot fight as well. He is trained in wrestling and can pin or tackle someone to the ground, or fight against someone trying to wrestle him. Although he isn't suicidal, he fights aggressively in battle and tries to finish the fight as fast as possible. Because of an arrow injury, his left arm is noticeably weaker than his right.
 
 Ljósbjǫrn has experience from several encounters, including:
 - Defending his home village during a Viking raid
