@@ -173,6 +173,8 @@ Finally, he tripped over a small indent and landed on the ground. As the warrior
 
 Sadly, the people called Ljósbjǫrn a coward and a dishonourable man for fleeing battle. Now that Úlfnir was dead, even his father spited him as the sword was passed down to him. Alfarr and Mjaðveig were more sympathetic and did not call him those things.
 
+Nowadays, he can only recall vague details about what happened during the Viking raid. For example, he knows that his brother was killed by the raiders but doesn't know exactly how.
+
 ## Name Translations
 - **Younger Futhark:** ᛚᛁᚢᛋᛒᛁᚬᚱᚾ
 - **English:** Ljosbjorn
