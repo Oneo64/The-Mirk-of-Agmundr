@@ -6,7 +6,7 @@
 	<tr> <td>Aliases</td> <td>Big puppy <i>(by Rúna)</i><br>Cursebearer <i>(by Sága)</i></td> </tr>
 	<tr> <td>Alignment</td> <td>Neutral</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company</td> </tr>
-	<tr> <td>Occupation</td> <td>Farmer<br>Hunter<br>Settler <i>(former)</i><br>Warrior <i>(retired)</i></td> </tr>
+	<tr> <td>Occupation</td> <td>Farmer<br>Hunter<br>Merchant<br>Settler <i>(former)</i><br>Warrior <i>(retired)</i></td> </tr>
 	<tr> <td>Hobbies</td> <td>Hunting<br>Tree-felling<br>Woodcutting</td> </tr>
 	<tr> <th colspan=2>Biographical information</th> </tr>
 	<tr> <td>Age</td> <td>25 <i>(before story)</i><br>26 <i>(after story)</i><br>38 <i>(current)</i></td> </tr>
@@ -23,7 +23,7 @@
 	<tr> <td>Eye color</td> <td>Pale blue</td> </tr>
 </tbody></table>
 
-Ljósbjǫrn the Survivor is a farmer, a hunter, and a retired warrior who spends his spare time felling trees, making firewood, and hunting deer. He was one of the settlers of Hrafnhamarr, arriving in Hallgrímr's company.
+Ljósbjǫrn the Survivor is a farmer, a hunter, and a retired warrior who spends his spare time felling trees, making firewood, and hunting deer. He works as a salesman for Rúna and sells wooden ornamentation in the local market. He was one of the settlers of Hrafnhamarr, arriving in Hallgrímr's company.
 
 ## Appearance
 Ljósbjǫrn is a weathered man with long wavy dark blond hair, a short scruffy beard, and pale skin. His pale blue eyes are downturned and hooded, making him look constantly sleep-deprived. He has a lean body softened by some fat, and he stands at a height of 5'9".
@@ -174,6 +174,9 @@ Finally, he tripped over a small indent and landed on the ground. As the warrior
 Sadly, the people called Ljósbjǫrn a coward and a dishonourable man for fleeing battle. Now that Úlfnir was dead, even his father spited him as the sword was passed down to him. Alfarr and Mjaðveig were more sympathetic and did not call him those things.
 
 Nowadays, he can only recall vague details about what happened during the Viking raid. For example, he knows that his brother was killed by the raiders but doesn't know exactly how.
+
+### Marriage
+After marrying his wife, Ljósbjǫrn had a daughter named Kjalvǫr. Because his wife began to prefer staying at home, he took on the responsibility of selling her craft in the local marketplace.
 
 ## Name Translations
 - **Younger Futhark:** ᛚᛁᚢᛋᛒᛁᚬᚱᚾ

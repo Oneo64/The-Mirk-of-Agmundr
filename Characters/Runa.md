@@ -5,7 +5,7 @@
 	<tr> <th colspan=2><img src="https://github.com/Oneo64/The-Mirk-of-Agmundr/blob/main/Art/Runa/PixelArtPortrait380x380.png" alt="test" width="270"></th> </tr>
 	<tr> <td>Alignment</td> <td>Neutral Good</td> </tr>
 	<tr> <td>Affiliation</td> <td>Hallgrímr's company</td> </tr>
-	<tr> <td>Occupation</td> <td>Merchant<br>Woodcarver<br>Farmer <i>(occasional)</i><br>Settler <i>(former)</i></td> </tr>
+	<tr> <td>Occupation</td> <td>Woodcarver<br>Farmer <i>(occasional)</i><br>Merchant <i>(retired)</i><br>Settler <i>(former)</i></td> </tr>
 	<tr> <td>Hobbies</td> <td>Carving<br>Exploring<br>Stargazing</td> </tr>
 	<tr> <th colspan=2>Biographical information</th> </tr>
 	<tr> <td>Age</td> <td>22 <i>(before story)</i><br>23 <i>(after story)</i><br>35 <i>(current)</i></td> </tr>
@@ -22,7 +22,7 @@
 	<tr> <td>Eye color</td> <td>Pale green</td> </tr>
 </tbody></table>
 
-Rúna is a merchant artisan who sells wooden ornamentation in the local market, and an occasional farmer. She was a settler who travelled to Newfoundland under Hallgrímr's command.
+Rúna is an artisan who makes wooden ornamentation and is also an occasional farmer. She was a settler who travelled to Newfoundland under Hallgrímr's command and was once a merchant.
 
 ## Appearance
 Rúna is a young woman with long wavy light-brunette hair, green wide-set eyes, freckles that were faded from age, and thin lips that are lightly curved. Her face is often soft and distant when relaxed. She has a curvaceous yet athletic figure, and her height is 5'3".
@@ -126,6 +126,9 @@ Several hours passed. By the time they were safe, the sun had begun to dawn. Rú
 Due to the raid, Rúna's family suffered a major blow; all their chickens were stolen, all but one cow was missing, and their home was ransacked. Her father was missing his left hand, meaning he could never fish the same way again.
 
 On the day Hallgrímr announced his plan of settlement, Rúna's father thought it was a good idea for her to join the expedition so that she could prosper. Initially, she was unsure whether she should go or not. But eventually, the positives outweighed the negatives. After preparation and packing, Rúna left for Newfoundland.
+
+### Marriage
+After marrying her husband, Rúna had a daughter named Kjalvǫr and couldn't stay in business while in labour. She began to prefer staying at home and taking care of their daughter, handing the responsibility to her husband.
 
 ## Name Translations
 - **Younger Futhark:** ᚱᚢᚾᛅ
